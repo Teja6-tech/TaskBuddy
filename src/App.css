@@ -1,0 +1,168 @@
+
+/* Minimal, clean styles for the Task Manager */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #f7f7f8;
+  color: #111111;
+}
+
+.App {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 16px;
+}
+
+header h1 {
+  margin: 0 0 4px 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 0;
+  color: #555;
+}
+
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+#inp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+#inp input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+}
+#inp button {
+  border: 0;
+  background: #8d8c8c;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+#inp button:hover{
+  transform: scale(1.2);
+  cursor: pointer;
+  background: #111111;
+  color: #ffffff;
+   
+}
+#btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#btns select {
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: #ffffff;
+  margin-bottom: 10px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: large;
+  font-weight: 600;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+#b button {
+  background: rgb(219, 232, 243);
+  border: 0;
+  cursor: pointer;
+  padding: 6px 8px;
+  margin-left: 5px;
+  border-radius: 6px;
+}
+#b1{
+  color: #16a34a;
+}
+#b2{
+  color: red;
+}
+#b1:hover{
+   cursor: pointer;
+   background-color: rgb(186, 240, 78);
+   color: white;
+   transform: scale(1.1);
+}
+#b2:hover{
+   cursor: pointer;
+   background-color: rgb(255, 131, 131);
+   color: white;
+    transform: scale(1.1);
+}
+
+.progress-tracker {
+  margin-top: 16px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #eeeeee;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #16a34a;
+  transition: width 1s ease;
+}
+
+.clear-btn {
+  margin-top: 16px;
+  background: #dc2626;
+  color: #ffffff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.clear-btn:hover{
+  transform: scale(1.1);
+}
